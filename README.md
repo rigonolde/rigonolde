@@ -22,3 +22,4 @@ Avant ça, j'ai été tech lead sur une plateforme de données pour des ONG et d
 
 Je suis dispo pour des missions freelance en télétravail (j'ai 1 ou 2 h de décalage avec la France).
 Le plus simple, c'est de m'écrire sur [LinkedIn](https://www.linkedin.com/in/zafimananga-josio-rigonolde-3743b7169).
+Vous pouvez aussi voir mon portfolio : [rigonolde.github.io](https://rigonolde.github.io)
